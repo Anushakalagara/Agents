@@ -1,0 +1,2 @@
+LangChain agents can use tools to solve tasks step by step.
+They reason about which tool to call, observe the result, and continue until the task is complete.

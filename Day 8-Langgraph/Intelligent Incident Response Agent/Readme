@@ -1,0 +1,20 @@
+''' POC Name:
+
+Incident Response Agent for Internal Ops Teams
+
+Goal:
+
+Build an agent that helps support/data/operations teams investigate incidents and respond faster.
+
+Inputs:
+user incident query
+optional logs or notes
+internal runbook documents
+support policies
+Outputs
+structured incident summary
+likely cause
+recommended actions
+severity hint
+email/update draft
+references from retrieved docs '''

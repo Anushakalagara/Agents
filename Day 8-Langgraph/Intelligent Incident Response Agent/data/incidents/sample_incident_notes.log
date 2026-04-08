@@ -1,0 +1,5 @@
+2026-03-31 08:12:13 IST Alert triggered: ETL freshness SLA missed for customer_revenue_daily
+2026-03-31 08:13:02 IST Airflow task failed on load_customer_revenue
+2026-03-31 08:13:08 IST Error: schema mismatch on column total_net_revenue
+2026-03-31 08:14:10 IST Support note: finance dashboard not updated since 06:00 IST
+2026-03-31 08:16:41 IST Ops note: upstream source team deployed reporting payload changes at 07:55 IST

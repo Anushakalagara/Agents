@@ -1,0 +1,6 @@
+Common operational patterns observed by support and ops teams:
+
+- A spike in 504 errors after deployment often points to a downstream dependency slowdown or connection pool exhaustion.
+- ETL incidents often begin with a schema mismatch, expired credential, or upstream data delivery delay.
+- Login failures after certificate rotation often show token validation errors while existing sessions continue to work.
+- Payment validation incidents can be caused by third-party processor outages or malformed payload changes.

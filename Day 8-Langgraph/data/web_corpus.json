@@ -1,0 +1,32 @@
+[
+  {
+    "id": "web_1",
+    "title": "Industry note on SSO outages",
+    "source": "mock_web",
+    "content": "Recent authentication incidents often involve certificate rotation, token validation mismatch, or identity provider misconfiguration. Existing sessions may continue while new logins fail."
+  },
+  {
+    "id": "web_2",
+    "title": "Research note on API latency",
+    "source": "mock_web",
+    "content": "API latency spikes are often linked to downstream dependency slowdown, poor connection pool sizing, or a recent deployment introducing expensive queries."
+  },
+  {
+    "id": "web_3",
+    "title": "Guide to evaluating document retrieval quality",
+    "source": "mock_web",
+    "content": "Retrieval quality improves when queries are normalized, top-k is tuned, and final synthesis cites both retrieved knowledge base evidence and outside context."
+  },
+  {
+    "id": "web_4",
+    "title": "General research workflow best practices",
+    "source": "mock_web",
+    "content": "A good research assistant first classifies the question, then routes to the best information source, gathers evidence, and finally synthesizes the answer."
+  },
+  {
+    "id": "web_5",
+    "title": "Recent note on payment support incidents",
+    "source": "mock_web",
+    "content": "Payment support incidents often involve failed renewals, card authorization issues, duplicate charges, or stale invoice state after retries."
+  }
+]

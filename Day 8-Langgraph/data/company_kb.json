@@ -1,0 +1,32 @@
+[
+  {
+    "id": "kb_1",
+    "title": "Billing Refund Policy",
+    "category": "billing",
+    "content": "Refunds are allowed within 7 days for accidental duplicate purchases. Subscription cancellation stops future billing but does not automatically refund past charges. Customers must provide order ID and payment email for faster resolution."
+  },
+  {
+    "id": "kb_2",
+    "title": "Technical Login Troubleshooting",
+    "category": "technical",
+    "content": "If users cannot log in, first verify whether the email is correct, password reset was attempted, and the authentication provider is healthy. Check status page for outages. If SSO fails, inspect token expiration and certificate configuration."
+  },
+  {
+    "id": "kb_3",
+    "title": "General Product Overview",
+    "category": "general",
+    "content": "The platform supports dashboards, reports, alerts, and team collaboration. Users can create projects, assign tasks, and configure integrations with third-party services."
+  },
+  {
+    "id": "kb_4",
+    "title": "Data Export FAQ",
+    "category": "technical",
+    "content": "Large exports may take several minutes. If export jobs fail, verify file size, network stability, and role permissions. Retry once after checking service health."
+  },
+  {
+    "id": "kb_5",
+    "title": "Invoice and Payment FAQ",
+    "category": "billing",
+    "content": "Invoices are generated at the start of each billing cycle. Failed payments can trigger account warnings. Customers can update payment methods from the billing settings page."
+  }
+]

@@ -1,0 +1,88 @@
+{
+  "original_query": "Compare our internal login troubleshooting guidance with recent authentication outage patterns and draft a stakeholder update email.",
+  "normalized_query": "compare our internal login troubleshooting guidance with recent authentication outage patterns and draft a stakeholder update email.",
+  "classified_intent": "hybrid",
+  "query_quality": "high",
+  "web_results": [
+    {
+      "title": "Industry note on SSO outages",
+      "source": "mock_web",
+      "content": "Recent authentication incidents often involve certificate rotation, token validation mismatch, or identity provider misconfiguration. Existing sessions may continue while new logins fail.",
+      "score": 2
+    },
+    {
+      "title": "Research note on API latency",
+      "source": "mock_web",
+      "content": "API latency spikes are often linked to downstream dependency slowdown, poor connection pool sizing, or a recent deployment introducing expensive queries.",
+      "score": 2
+    },
+    {
+      "title": "General research workflow best practices",
+      "source": "mock_web",
+      "content": "A good research assistant first classifies the question, then routes to the best information source, gathers evidence, and finally synthesizes the answer.",
+      "score": 2
+    }
+  ],
+  "rag_results": [
+    {
+      "id": "kb_2",
+      "title": "Technical Login Troubleshooting",
+      "category": "technical",
+      "content": "If users cannot log in, first verify whether the email is correct, password reset was attempted, and the authentication provider is healthy. Check status page for outages. If SSO fails, inspect token expiration and certificate configuration.",
+      "score": 5
+    },
+    {
+      "id": "kb_1",
+      "title": "Billing Refund Policy",
+      "category": "billing",
+      "content": "Refunds are allowed within 7 days for accidental duplicate purchases. Subscription cancellation stops future billing but does not automatically refund past charges. Customers must provide order ID and payment email for faster resolution.",
+      "score": 2
+    },
+    {
+      "id": "kb_3",
+      "title": "General Product Overview",
+      "category": "general",
+      "content": "The platform supports dashboards, reports, alerts, and team collaboration. Users can create projects, assign tasks, and configure integrations with third-party services.",
+      "score": 2
+    }
+  ],
+  "draft_response": "Query: Compare our internal login troubleshooting guidance with recent authentication outage patterns and draft a stakeholder update email.\nIntent: hybrid\nQuery quality: high\nLoop count: 0\n\nKnowledge Base Findings:\n1. Technical Login Troubleshooting - score=5\n   If users cannot log in, first verify whether the email is correct, password reset was attempted, and the authentication provider is healthy. Check status page for outages. If SSO fails, inspect token expiration and certificate configuration.\n2. Billing Refund Policy - score=2\n   Refunds are allowed within 7 days for accidental duplicate purchases. Subscription cancellation stops future billing but does not automatically refund past charges. Customers must provide order ID and payment email for faster resolution.\n3. General Product Overview - score=2\n   The platform supports dashboards, reports, alerts, and team collaboration. Users can create projects, assign tasks, and configure integrations with third-party services.\n\nWeb Findings:\n1. Industry note on SSO outages - score=2\n   Recent authentication incidents often involve certificate rotation, token validation mismatch, or identity provider misconfiguration. Existing sessions may continue while new logins fail.\n2. Research note on API latency - score=2\n   API latency spikes are often linked to downstream dependency slowdown, poor connection pool sizing, or a recent deployment introducing expensive queries.\n3. General research workflow best practices - score=2\n   A good research assistant first classifies the question, then routes to the best information source, gathers evidence, and finally synthesizes the answer.\n\nSynthesis Summary:\n- Combined both internal knowledge and external-style evidence to create the answer.",
+  "final_response": "Query: Compare our internal login troubleshooting guidance with recent authentication outage patterns and draft a stakeholder update email.\nIntent: hybrid\nQuery quality: high\nLoop count: 0\n\nKnowledge Base Findings:\n1. Technical Login Troubleshooting - score=5\n   If users cannot log in, first verify whether the email is correct, password reset was attempted, and the authentication provider is healthy. Check status page for outages. If SSO fails, inspect token expiration and certificate configuration.\n2. Billing Refund Policy - score=2\n   Refunds are allowed within 7 days for accidental duplicate purchases. Subscription cancellation stops future billing but does not automatically refund past charges. Customers must provide order ID and payment email for faster resolution.\n3. General Product Overview - score=2\n   The platform supports dashboards, reports, alerts, and team collaboration. Users can create projects, assign tasks, and configure integrations with third-party services.\n\nWeb Findings:\n1. Industry note on SSO outages - score=2\n   Recent authentication incidents often involve certificate rotation, token validation mismatch, or identity provider misconfiguration. Existing sessions may continue while new logins fail.\n2. Research note on API latency - score=2\n   API latency spikes are often linked to downstream dependency slowdown, poor connection pool sizing, or a recent deployment introducing expensive queries.\n3. General research workflow best practices - score=2\n   A good research assistant first classifies the question, then routes to the best information source, gathers evidence, and finally synthesizes the answer.\n\nSynthesis Summary:\n- Combined both internal knowledge and external-style evidence to create the answer.\n\nApproval Status:\n- approved\n\nCritique:\n- Score: 8/10\n- Feedback: Good evidence coverage from both sources. Response quality is acceptable for approval.\n\nReliability Notes:\n- Recovered from error: False\n- Fallback used: False\n- Cached response used: False\n- Retry attempts: 0",
+  "critique_score": 8,
+  "critique_feedback": "Good evidence coverage from both sources. Response quality is acceptable for approval.",
+  "loop_count": 0,
+  "max_loops": 3,
+  "last_failed_node": "",
+  "error_message": "",
+  "error_history": [],
+  "fallback_used": false,
+  "used_cached_response": false,
+  "recovered_from_error": false,
+  "simulate_web_failure": false,
+  "simulate_rag_failure": false,
+  "fail_web_attempts_remaining": 0,
+  "fail_rag_attempts_remaining": 0,
+  "approval_required": true,
+  "approval_request": {
+    "query": "Compare our internal login troubleshooting guidance with recent authentication outage patterns and draft a stakeholder update email.",
+    "critique_score": 8,
+    "loop_count": 0,
+    "draft_preview": "Query: Compare our internal login troubleshooting guidance with recent authentication outage patterns and draft a stakeholder update email.\nIntent: hybrid\nQuery quality: high\nLoop count: 0\n\nKnowledge Base Findings:\n1. Technical Login Troubleshooting "
+  },
+  "approval_status": "approved",
+  "approval_log": [
+    "Pending approval logged with payload: {'query': 'Compare our internal login troubleshooting guidance with recent authentication outage patterns and draft a stakeholder update email.', 'critique_score': 8, 'loop_count': 0, 'draft_preview': 'Query: Compare our internal login troubleshooting guidance with recent authentication outage patterns and draft a stakeholder update email.\\nIntent: hybrid\\nQuery quality: high\\nLoop count: 0\\n\\nKnowledge Base Findings:\\n1. Technical Login Troubleshooting '}",
+    "Stubbed HITL decision: auto-approved after 1 second delay."
+  ],
+  "execution_log": [
+    "Initialized graph for query: Compare our internal login troubleshooting guidance with recent authentication outage patterns and draft a stakeholder update email.",
+    "Intent classified as 'hybrid' with query quality 'high'.",
+    "Web search succeeded with 3 result(s).",
+    "RAG search succeeded with 3 result(s).",
+    "Synthesizer generated draft response.",
+    "Critique scored the draft as 8/10. Feedback: Good evidence coverage from both sources. Response quality is acceptable for approval.",
+    "Approval node completed with stubbed auto-approval.",
+    "Finalize node produced final response.",
+    "Persisted Day 10 state to JSON."
+  ]
+}
