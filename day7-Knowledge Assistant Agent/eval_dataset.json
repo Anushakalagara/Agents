@@ -1,0 +1,22 @@
+[
+  {
+    "query": "What is the leave policy?",
+    "expected_keywords": ["20 paid leave days", "5 days", "company_policy.md"]
+  },
+  {
+    "query": "What file types does the platform support?",
+    "expected_keywords": ["PDF", "TXT", "Markdown", "product_manual.md"]
+  },
+  {
+    "query": "What must new employees complete within 7 days?",
+    "expected_keywords": ["security training", "7 days", "onboarding_notes.md"]
+  },
+  {
+    "query": "Generate an email requesting 2 days leave due to a medical appointment.",
+    "expected_keywords": ["Dear Team", "medical appointment", "Best regards"]
+  },
+  {
+    "query": "What is 20 * 3?",
+    "expected_keywords": ["60"]
+  }
+]

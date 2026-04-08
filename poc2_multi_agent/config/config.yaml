@@ -1,0 +1,26 @@
+model:
+  name: openai/gpt-oss-120b
+  temperature: 0
+  max_tokens: 800
+
+features:
+  enable_planner: true
+  enable_researcher: true
+  enable_verifier: true
+  enable_writer: true
+  enable_web_search: true
+  enable_rag: true
+  enable_streaming: true
+
+api:
+  host: 127.0.0.1
+  port: 8000
+
+limits:
+  max_latency_seconds: 60
+  max_token_budget: 50000
+
+costs:
+  openai/gpt-oss-120b:
+    input_per_1k: 0.002
+    output_per_1k: 0.006

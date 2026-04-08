@@ -1,0 +1,162 @@
+[
+  {
+    "input": "John Doe is a Senior Data Engineer. Reach him at john.doe@example.com.",
+    "reference": {
+      "name": "John Doe",
+      "email": "john.doe@example.com",
+      "role": "Senior Data Engineer"
+    }
+  },
+  {
+    "input": "Priya Sharma works as an ML Engineer and her email is priya.sharma@company.ai.",
+    "reference": {
+      "name": "Priya Sharma",
+      "email": "priya.sharma@company.ai",
+      "role": "ML Engineer"
+    }
+  },
+  {
+    "input": "Ravi Kumar, Product Manager, can be contacted at ravi.kumar@startup.io.",
+    "reference": {
+      "name": "Ravi Kumar",
+      "email": "ravi.kumar@startup.io",
+      "role": "Product Manager"
+    }
+  },
+  {
+    "input": "Ananya Reddy is an AI Intern. Her email is ananya.reddy@example.org.",
+    "reference": {
+      "name": "Ananya Reddy",
+      "email": "ananya.reddy@example.org",
+      "role": "AI Intern"
+    }
+  },
+  {
+    "input": "Contact Sarah Lee, Data Analyst, at sarah.lee@analytics.com.",
+    "reference": {
+      "name": "Sarah Lee",
+      "email": "sarah.lee@analytics.com",
+      "role": "Data Analyst"
+    }
+  },
+  {
+    "input": "Michael Chen is a Backend Developer. Email: michael.chen@infra.dev",
+    "reference": {
+      "name": "Michael Chen",
+      "email": "michael.chen@infra.dev",
+      "role": "Backend Developer"
+    }
+  },
+  {
+    "input": "Nisha Verma works as Business Analyst and can be reached at nisha.verma@biz.org.",
+    "reference": {
+      "name": "Nisha Verma",
+      "email": "nisha.verma@biz.org",
+      "role": "Business Analyst"
+    }
+  },
+  {
+    "input": "Arjun Patel is a DevOps Engineer. His contact email is arjun.patel@cloudops.io.",
+    "reference": {
+      "name": "Arjun Patel",
+      "email": "arjun.patel@cloudops.io",
+      "role": "DevOps Engineer"
+    }
+  },
+  {
+    "input": "Sneha Kapoor, Software Engineer, email sneha.kapoor@techmail.com",
+    "reference": {
+      "name": "Sneha Kapoor",
+      "email": "sneha.kapoor@techmail.com",
+      "role": "Software Engineer"
+    }
+  },
+  {
+    "input": "Rahul Mehta serves as Project Coordinator. Email rahul.mehta@pmoffice.net",
+    "reference": {
+      "name": "Rahul Mehta",
+      "email": "rahul.mehta@pmoffice.net",
+      "role": "Project Coordinator"
+    }
+  },
+  {
+    "input": "Pooja Nair is a QA Engineer. Contact: pooja.nair@testlab.io",
+    "reference": {
+      "name": "Pooja Nair",
+      "email": "pooja.nair@testlab.io",
+      "role": "QA Engineer"
+    }
+  },
+  {
+    "input": "Amit Sinha, Solutions Architect, amit.sinha@enterprise.cloud",
+    "reference": {
+      "name": "Amit Sinha",
+      "email": "amit.sinha@enterprise.cloud",
+      "role": "Solutions Architect"
+    }
+  },
+  {
+    "input": "Meera Joshi is an HR Specialist. You can write to meera.joshi@peoplehub.co",
+    "reference": {
+      "name": "Meera Joshi",
+      "email": "meera.joshi@peoplehub.co",
+      "role": "HR Specialist"
+    }
+  },
+  {
+    "input": "Karan Malhotra is a Security Engineer. Email: karan.malhotra@securemail.dev",
+    "reference": {
+      "name": "Karan Malhotra",
+      "email": "karan.malhotra@securemail.dev",
+      "role": "Security Engineer"
+    }
+  },
+  {
+    "input": "Neha Iyer is a Data Scientist and her email is neha.iyer@mlworld.ai.",
+    "reference": {
+      "name": "Neha Iyer",
+      "email": "neha.iyer@mlworld.ai",
+      "role": "Data Scientist"
+    }
+  },
+  {
+    "input": "Vikram Rao, Cloud Engineer, can be reached at vikram.rao@multicloud.com.",
+    "reference": {
+      "name": "Vikram Rao",
+      "email": "vikram.rao@multicloud.com",
+      "role": "Cloud Engineer"
+    }
+  },
+  {
+    "input": "Shreya Das is a UI Designer. Her contact email is shreya.das@designlab.studio.",
+    "reference": {
+      "name": "Shreya Das",
+      "email": "shreya.das@designlab.studio",
+      "role": "UI Designer"
+    }
+  },
+  {
+    "input": "Deepak Roy works as Technical Writer. Email deepak.roy@docszone.io",
+    "reference": {
+      "name": "Deepak Roy",
+      "email": "deepak.roy@docszone.io",
+      "role": "Technical Writer"
+    }
+  },
+  {
+    "input": "Aisha Khan is an Operations Manager and can be reached at aisha.khan@opsdesk.net.",
+    "reference": {
+      "name": "Aisha Khan",
+      "email": "aisha.khan@opsdesk.net",
+      "role": "Operations Manager"
+    }
+  },
+  {
+    "input": "Rohit Bansal, Support Engineer, email rohit.bansal@helpnow.support",
+    "reference": {
+      "name": "Rohit Bansal",
+      "email": "rohit.bansal@helpnow.support",
+      "role": "Support Engineer"
+    }
+  }
+]

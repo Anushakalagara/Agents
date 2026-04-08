@@ -1,0 +1,17 @@
+[
+  {
+    "query": "Compare LangChain and LangGraph",
+    "expected_keywords": ["LangChain", "LangGraph"],
+    "expected_sources": ["https://example.com/article1", "internal_doc_1"]
+  },
+  {
+    "query": "Explain enterprise research workflow",
+    "expected_keywords": ["research", "workflow"],
+    "expected_sources": ["https://example.com/article1"]
+  },
+  {
+    "query": "Tell me the differences between tools and agents",
+    "expected_keywords": ["tools", "agents"],
+    "expected_sources": ["https://example.com/article2"]
+  }
+]
