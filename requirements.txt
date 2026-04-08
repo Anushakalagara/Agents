@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pydantic
+python-dotenv
+pyyaml
+langgraph
+langchain
+langchain-groq
+httpx
+cachetools
